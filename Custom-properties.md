@@ -3,14 +3,18 @@
 
 ### Custom Properties
 
-We hebben in de styleguide Nazneen's menu gebruikt. Nazneen had van de kleuren al custom properties gemaakt. Ik had wel in het css bestand comments geplaats om duidelijker te maken. Ik heb daarnaast verder gekeken naar wat voor elementen ik nog meer om kon zetten naar custom properties.
+We hebben in de styleguide Nazneen's menu gebruikt. Nazneen had van de kleuren al custom properties gemaakt. Ik had een paar benamingen aangepast en ik had ook in het css bestand ("landings-pagina.css") comments geplaats om het wat duidelijker te maken. Daarnaast heb ik verder gekeken naar wat voor elementen ik nog meer om kon zetten naar custom properties. Om dat te doen heb ik een `:ROOT` gebruikt binnen deze root heb ik verschillende variabelen aangemaakt.
 
-### 💡Om custom properties te maken heb ik de `:ROOT` gebruikt. Binnen deze root heb ik verschillende variabelen aangemaakt.
+### 💡Om custom properties te maken heb ik de `:ROOT` gebruikt.
+
+***
+
 
 🔎Bekijk [hier](https://github.com/Marwaxhello/look-and-feel-custom-properties/commit/88d56dead11a85743d85985af4c4295075e1bad9#diff-bdcd291475465c4c3a5d07d4609c34337b78928e40df0cc90cfc6175f70adaaaR1-R14) de code van mijn variabelen in mijn `:ROOT`
 
 🔎Bekijk [hier](https://github.com/Marwaxhello/look-and-feel-custom-properties/commit/88d56dead11a85743d85985af4c4295075e1bad9#diff-bdcd291475465c4c3a5d07d4609c34337b78928e40df0cc90cfc6175f70adaaaR56) de comments in mijn code
 
+### Mediaquery
 
 We hebben ook geprobeerd om een mediaquery toe te passen op de styleguide. Het is niet helemaal gelukt om het responsive te krijgen, maar over het algemeen schaalt het goed op de iPad en op de mobiel. De media query is vooral ingezet om de breedte van de navigatie te veranderen. In de volgende sprint zal ik gebruik maken van container queries.
 
